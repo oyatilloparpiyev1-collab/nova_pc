@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2048 PUZZLE GAME</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header class="header">
+        <div>
+            <h1>2048 <span>PUZZLE</span></h1>
+            <p>NUMBER MERGE CHALLENGE</p>
+        </div>
+
+        <div class="theme-buttons">
+            <button id="themeBtn">🌙</button>
+        </div>
+    </header>
+
+    <section class="top-info">
+
+        <div class="score-box">
+            <small>SCORE</small>
+            <h2 id="score">0</h2>
+        </div>
+
+        <div class="score-box">
+            <small>BEST SCORE</small>
+            <h2 id="bestScore">0</h2>
+        </div>
+
+    </section>
+
+    <div class="game-info">
+        <div>
+            <h2>Join the numbers!</h2>
+            <p>2048 raqamiga yetishga harakat qiling.</p>
+        </div>
+
+        <button id="newGameBtn">NEW GAME ↻</button>
+    </div>
+
+    <div class="game-board" id="board">
+
+        <div class="grid-background">
+            <div class="cell"></div><div class="cell"></div>
+            <div class="cell"></div><div class="cell"></div>
+
+            <div class="cell"></div><div class="cell"></div>
+            <div class="cell"></div><div class="cell"></div>
+
+            <div class="cell"></div><div class="cell"></div>
+            <div class="cell"></div><div class="cell"></div>
+
+            <div class="cell"></div><div class="cell"></div>
+            <div class="cell"></div><div class="cell"></div>
+        </div>
+
+        <div class="tiles" id="tiles"></div>
+
+        <div class="game-overlay hidden" id="gameOverlay">
+            <h2 id="overlayTitle">YOU WIN!</h2>
+            <p id="overlayText">Tabriklaymiz!</p>
+            <button id="continueBtn">CONTINUE</button>
+            <button id="againBtn">NEW GAME</button>
+        </div>
+
+    </div>
+
+    <div class="game-controls">
+        <button id="undoBtn">↶ UNDO</button>
+        <button id="restartBtn">⟳ RESTART</button>
+    </div>
+
+    <div class="mobile-controls">
+        <button data-move="up">▲</button>
+
+        <div>
+            <button data-move="left">◀</button>
+            <button data-move="down">▼</button>
+            <button data-move="right">▶</button>
+        </div>
+    </div>
+
+    <section class="instructions">
+        <h3>🎮 Qanday o‘ynaladi?</h3>
+        <p>
+            Bir xil raqamlarni birlashtiring. Har bir harakatda
+            yangi raqam paydo bo‘ladi. 2048 raqamiga yeting!
+        </p>
+        <p>
+            Kompyuterda: ← ↑ → ↓ tugmalari.
+            Telefonda: ekranni suring yoki tugmalardan foydalaning.
+        </p>
+    </section>
+
+    <footer>
+        <p>2048 PUZZLE GAME © 2026</p>
+        <p>Challenge Your Brain!</p>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+

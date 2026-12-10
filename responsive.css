@@ -1,0 +1,131 @@
+
+/* Planshet */
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 20px 12px;
+    }
+
+    .container {
+        max-width: 460px;
+    }
+
+    .header h1 {
+        font-size: 31px;
+    }
+
+    .game-board {
+        padding: 9px;
+    }
+
+    .grid-background,
+    .tiles {
+        inset: 9px;
+        gap: 8px;
+    }
+}
+
+/* Telefon */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    .header h1 {
+        font-size: 26px;
+    }
+
+    .header p {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+
+    .score-box {
+        padding: 12px 5px;
+    }
+
+    .score-box h2 {
+        font-size: 21px;
+    }
+
+    .game-info h2 {
+        font-size: 15px;
+    }
+
+    .game-info p {
+        font-size: 10px;
+    }
+
+    #newGameBtn {
+        padding: 11px 9px;
+        font-size: 9px;
+    }
+
+    .game-board {
+        padding: 8px;
+        border-radius: 12px;
+    }
+
+    .grid-background,
+    .tiles {
+        inset: 8px;
+        gap: 6px;
+    }
+
+    .cell {
+        border-radius: 6px;
+    }
+
+    .tile {
+        border-radius: 6px;
+        font-size: clamp(18px, 7vw, 27px);
+    }
+
+    .game-controls button {
+        padding: 12px 5px;
+        font-size: 11px;
+    }
+
+    .mobile-controls {
+        display: block;
+    }
+
+    .mobile-controls button {
+        width: 54px;
+        height: 47px;
+    }
+
+    .instructions {
+        padding: 15px;
+    }
+}
+
+/* Kichik telefonlar */
+
+@media (max-width: 350px) {
+
+    .header h1 {
+        font-size: 22px;
+    }
+
+    .theme-buttons button {
+        width: 37px;
+        height: 37px;
+    }
+
+    .grid-background,
+    .tiles {
+        gap: 5px;
+    }
+
+    .game-info {
+        align-items: flex-start;
+    }
+
+    .tile {
+        font-size: 18px;
+    }
+}
